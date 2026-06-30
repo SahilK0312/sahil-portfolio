@@ -1,0 +1,26 @@
+Sahil Khatri
+Senior Flutter Developer / Mobile Engineer
+Ahmedabad, India
+
+Email: sahilkhatri312@gmail.com
+Phone: +91 9106955993
+GitHub: https://github.com/SahilK0312
+LinkedIn: https://www.linkedin.com/in/sahil-khatri-b545971b7/
+
+Profile
+Senior Flutter Developer with 3.5+ years of experience building scalable, high-performance mobile applications, realtime systems, CRM workflows, streaming features, Firebase integrations, REST API driven products, and enterprise mobile experiences.
+
+Core Skills
+Flutter, Dart, Riverpod, GetX, Firebase, Supabase, REST APIs, WebSockets, Agora SDK, HLS Streaming, Node.js, MongoDB, React, TypeScript, Clean Architecture, performance optimization, AI-assisted engineering.
+
+Experience
+CodnestX Tech Dynamics - Senior Flutter Developer - Mar 2025 to Present
+Ingenious Minds Lab - Flutter Developer - Sep 2022 to Mar 2025
+Technource - Flutter Developer Trainee - Jul 2022 to Sep 2022
+
+Featured Projects
+Karuna Care - Live streaming donation and animal welfare platform.
+Makanify CRM - Real estate CRM and dashboard workflows.
+Vista Reels - Short video discovery, realtime chat, and optimized media playback.
+Pawrpose - AI-assisted pet care, emotion insights, and recommendation flows.
+Yuktimed - Healthcare enterprise workflows with dynamic forms and API-backed data.
